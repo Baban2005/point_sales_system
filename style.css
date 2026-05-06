@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.pos-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 24px;
+    color: #333;
+}
+
+.menu-list {
+    background: #fffbe6;
+    padding: 15px 40px;
+    border: 1px solid #ffe58f;
+    border-radius: 5px;
+}
+
+.input-group {
+    margin: 15px 0;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #e0e0e0;
+    border: 1px solid #999;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+button:hover {
+    background-color: #d0d0d0;
+}
+
+#receipt-area {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed #ccc;
+}
+
+#payment-section {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#change-area {
+    margin-top: 15px;
+    font-size: 16px;
+    padding: 10px;
+    background-color: #eafaf1;
+    border-left: 4px solid #2ecc71;
+    border-radius: 4px;
+}
+
+#change-area p {
+    margin: 0;
+}
+
+#add-food-choice-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+#add-food-choice-btn:hover {
+    background-color: #45a049;
+}
+
+.order-row {
+    background: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}

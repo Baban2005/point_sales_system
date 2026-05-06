@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Canteen POS System</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <div class="pos-container">
+        <h1>Welcome to the canteen! Here are our street foods menu.</h1>
+        <p>Prices are shown below. <i>Click finalize order button once you're sure with your orders.</i></p>
+        <ul class="menu-list">
+            <li>Burger - 60 pesos</li>
+            <li>Fries - 50 pesos</li>
+            <li>Fishbol - 20 pesos</li>
+            <li>Kikiam - 25 pesos</li>
+            <li><b>Extras:</b></li>
+            <li>Rice - 15 pesos</li>
+            <li>Drink - 20 pesos</li>
+            <li>Extra Cheese - 10 pesos</li>
+        </ul>
+        <div class="order-section">
+            <button type="button" id="add-item-btn" style="font-size: 18px; padding: 10px 15px;">Add a food
+                item</button>
+            <div id="order-rows-container"
+                style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 15px; margin-bottom: 20px;">
+                <div class="item-block" style="display: flex; flex-direction: column; width: 180px;">
+                    <div class="input-group" style="margin: 0 0 10px 0;">
+                        <label class="choice-label" style="font-weight: normal;">Choice</label>
+                        <select class="food-choice">
+                            <option value="none">none</option>
+                            <option value="burger">burger</option>
+                            <option value="fries">fries</option>
+                            <option value="fishbol">fishbol</option>
+                            <option value="kikiam">kikiam</option>
+                            <option value="rice">rice</option>
+                            <option value="drink">drink</option>
+                            <option value="cheese">extra cheese</option>
+                        </select>
+                    </div>
+                    <div class="input-group" style="margin: 0;">
+                        <label style="font-weight: normal;">Quantity</label>
+                        <input type="number" class="food-quantity" value="1" min="1">
+                    </div>
+                </div>
+            </div>
+            <button type="button" id="finalize-btn" style="font-size: 18px; padding: 10px 15px;">Finalize order</button>
+            <button type="button" id="new-order-btn" style="background-color: #f44336; color: white;">New Order</button>
+        </div>
+        <div id="receipt-area"></div>
+        <div id="payment-section" style="display: none;">
+            <div class="input-group">
+                <label>Amount Paid (₱)</label>
+                <input type="number" id="amount-paid" min="0">
+            </div>
+            <button type="button" id="pay-btn">Pay</button>
+            <div id="change-area"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
